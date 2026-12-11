@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Restaurant</title><style>
+:root{--g:#143b2f;--c:#f7f1e5;--a:#d99a2b;--t:#23201b}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font:16px/1.6 system-ui,sans-serif;background:var(--c);color:var(--t)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15}h2{font-size:2rem;margin-bottom:20px}
+.note{background:#fff3b0;text-align:center;padding:8px 16px;font-size:.85rem}
+nav{background:var(--g);color:var(--c);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:16px 6vw}.sub a.on{background:var(--g);color:#fff;border-radius:20px;padding:4px 12px;text-decoration:none}nav a{display:inline-block;color:var(--c);text-decoration:none;margin-right:16px}
+header{background:radial-gradient(circle at 80% 20%,#28664f,var(--g) 60%);color:var(--c);padding:80px 6vw}h1{font-size:clamp(2.4rem,7vw,4.5rem);max-width:none}header p{margin:18px 0 28px;max-width:46ch}
+.btn{display:inline-block;padding:12px 22px;border-radius:40px;background:var(--a);color:#201500;text-decoration:none;font-weight:600;margin:0 8px 8px 0}.alt{background:transparent;border:1px solid currentColor;color:inherit}
+section{padding:56px 6vw}.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#fff;border-radius:16px;padding:24px;border-top:4px solid var(--a)}.dark{background:var(--g);color:var(--c)}
+footer{padding:24px 6vw;font-size:.85rem;border-top:1px solid #0002}
+.page{display:none;min-height:70vh}.page.on{display:block}.tag{background:#fff3b0;padding:8px 12px;border-radius:8px;margin-bottom:20px}.cat{font-size:1.4rem;margin:28px 0 12px}.center{text-align:center}.face{width:96px;height:96px;border-radius:50%;background:#e8e0cf;margin:0 auto 12px;display:grid;place-items:center}nav a.on{border-bottom:2px solid var(--a)}
+nav span{display:flex;width:100%;max-width:520px;border:1px solid #f7f1e566;border-radius:12px;padding:4px}nav span a{flex:1 1 auto;margin:0;text-align:center;padding:6px 2px;font-size:clamp(.7rem,3.3vw,1rem);border-radius:8px;white-space:nowrap}nav a.on{border:0;background:var(--a);color:#201500}
+label{display:block;margin-bottom:10px;font-size:.9rem}input,textarea{display:block;width:100%;font:inherit;padding:8px;border:1px solid #0003;border-radius:8px}.chk input{display:inline;width:auto}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.row input{width:76px;flex:none}button{font:inherit;font-weight:600;padding:9px 16px;border:0;border-radius:30px;background:var(--a);color:#201500;margin:4px 6px 0 0;cursor:pointer}.sub a{display:inline-block;margin:0 12px 12px 0;color:var(--g);font-weight:600}.big{font-size:2rem;font-weight:700}.bar{margin-bottom:12px}.bar i{display:block;height:10px;background:var(--a);border-radius:6px}
+nav span{display:grid;grid-template-columns:repeat(4,1fr);max-width:none}@media(min-width:800px){nav span{display:flex;max-width:680px}}
+[hidden]{display:none!important}select{display:block;width:100%;font:inherit;padding:8px;border-radius:8px}#cartList .card{margin-bottom:10px}#cartBtn{position:fixed;left:16px;right:16px;bottom:16px;max-width:420px;margin:auto;text-align:center;background:var(--g);color:#fff;padding:14px;border-radius:40px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px #0005}footer{padding-bottom:90px}
+.pay{border:0;padding:0;margin:0 0 12px;display:flex;gap:8px}.pay legend{font-size:.9rem;margin-bottom:6px}.pay label{flex:1;margin:0;position:relative}.pay input{position:absolute;opacity:0}.pay span{display:block;text-align:center;padding:10px;border:2px solid var(--a);border-radius:30px;font-weight:600}.pay input:checked+span{background:var(--a)}.pay input:focus-visible+span{outline:2px solid var(--g)}
+</style></head><body>
+
+<nav><strong>Your Restaurant</strong><span><a href="#home">Home</a><a href="#menu">Menu</a><a href="#team">Team</a><a href="#banquet">Banquet</a><a href="#contact">Contact</a><a href="#legal">Legal</a><a href="#kitchen">Kitchen</a><a href="#manager">Management</a></span></nav>
+<div id="home" class="page"><header><h1>Good food,<br>big celebrations.</h1><p>Restaurant and banquet in Varanasi. Open daily, 10 AM to midnight.</p>
+<a class="btn" href="tel:+919336256603">Call to reserve</a></header><section><h2>Welcome to Your Restaurant</h2><p>A restaurant and banquet in Varanasi for family meals, evenings with friends and celebrations.</p></section><section style="padding-top:0"><h2>Popular picks</h2><div class="grid" id="popList"><div class="card"><h3>Paneer Butter Masala</h3><p>Creamy tomato gravy<br><strong>₹260</strong></p></div><div class="card"><h3>Hakka Noodles</h3><p>Wok-tossed with vegetables<br><strong>₹150</strong></p></div><div class="card"><h3>Paneer Tikka</h3><p>Chargrilled, with mint chutney<br><strong>₹220</strong></p></div><div class="card"><h3>Cold Coffee</h3><p>Chilled and creamy<br><strong>₹110</strong></p></div></div><p style="margin-top:20px"><a class="btn" href="#menu">See full menu</a></p></section><section class="dark"><h2>Host your celebration</h2><p>Birthdays, family functions and get-togethers.</p><p style="margin-top:20px"><a class="btn" href="#banquet">Explore the banquet</a></p></section><section><h2>Plan your visit</h2><div class="grid"><div class="card"><h3>Open daily</h3><p>10:00 AM to 12:00 AM</p></div><div class="card"><h3>Find us</h3><p>Your address, Varanasi</p></div></div><p style="margin-top:20px"><a class="btn" href="tel:+919336256603">Call to reserve</a><a class="btn alt" href="#contact">Contact us</a></p></section></div>
+<section id="menu" class="page"><h2>Our menu</h2><div id="menuList"><h3 class="cat">Starters</h3><div class="grid"><div class="card"><h3>Paneer Tikka</h3><p>Chargrilled cottage cheese with mint chutney<br><strong>₹220</strong></p></div><div class="card"><h3>Veg Spring Roll</h3><p>Crisp rolls with a vegetable filling<br><strong>₹160</strong></p></div><div class="card"><h3>Chilli Potato</h3><p>Sweet and spicy fried potato<br><strong>₹150</strong></p></div></div><h3 class="cat">Main course</h3><div class="grid"><div class="card"><h3>Paneer Butter Masala</h3><p>Paneer in a creamy tomato gravy<br><strong>₹260</strong></p></div><div class="card"><h3>Dal Makhani</h3><p>Slow-cooked black lentils<br><strong>₹220</strong></p></div><div class="card"><h3>Butter Naan</h3><p>Soft tandoor bread<br><strong>₹50</strong></p></div></div><h3 class="cat">Chinese</h3><div class="grid"><div class="card"><h3>Hakka Noodles</h3><p>Wok-tossed noodles with vegetables<br><strong>₹160</strong></p></div><div class="card"><h3>Veg Manchurian</h3><p>Vegetable balls in a tangy sauce<br><strong>₹170</strong></p></div><div class="card"><h3>Fried Rice</h3><p>Rice tossed with vegetables<br><strong>₹150</strong></p></div></div><h3 class="cat">Drinks and desserts</h3><div class="grid"><div class="card"><h3>Cold Coffee</h3><p>Chilled and creamy<br><strong>₹110</strong></p></div><div class="card"><h3>Sweet Lassi</h3><p>Thick yoghurt drink<br><strong>₹80</strong></p></div><div class="card"><h3>Gulab Jamun</h3><p>Warm syrup-soaked dumplings<br><strong>₹60</strong></p></div></div></div></section><section id="team" class="page"><h2>Our team</h2><div class="grid"><div class="card center"><div class="face">Photo</div><h3>Owner</h3><p>Name to be added</p></div><div class="card center"><div class="face">Photo</div><h3>Manager</h3><p>Name to be added</p></div><div class="card center"><div class="face">Photo</div><h3>Head Chef</h3><p>Name to be added</p></div><div class="card center"><div class="face">Photo</div><h3>Service Lead</h3><p>Name to be added</p></div></div></section>
+<section id="banquet" class="page dark"><h2>Celebrate with us</h2><p>Planning a birthday, family function or get-together? Call to ask about dates, capacity and packages.</p><p style="margin-top:20px"><a class="btn" href="tel:+919336256603">Enquire about the banquet</a></p></section>
+<section id="contact" class="page"><h2>Contact us</h2><div class="grid"><div class="card"><h3>WhatsApp</h3><p><a href="https://wa.me/919336256603" target="_blank" rel="noopener">+91 93362 56603</a></p></div>
+<div class="card"><h3>Address</h3><p>Your address, Varanasi</p></div>
+<div class="card"><h3>Hours</h3><p>Every day<br>10:00 AM to 12:00 AM</p></div>
+<div class="card"><h3>Phone</h3><p><a href="tel:+919336256603">+91 93362 56603</a></p></div>
+</div></section>
+<section id="legal" class="page"><h2>Legal and copyright</h2><div class="grid"><div class="card"><h3>Copyright</h3><p>© 2026 Your Restaurant. Original text, design and photographs owned by the business are protected under the Copyright Act, 1957. All rights reserved, except for material belonging to others.</p></div><div class="card"><h3>Use of this website</h3><p>You may view and share links to these pages for personal use. Please do not copy, republish or commercially use our content without written permission.</p></div><div class="card"><h3>Material owned by others</h3><p>Names, trademarks, maps, reviews and other third-party material belong to their respective owners. A link does not imply ownership or endorsement.</p></div><div class="card"><h3>Report a concern</h3><p>If you believe something here infringes your rights, call +91 93362 56603 with your name, contact details, the item concerned and proof of ownership. We will review it and remove or correct material where appropriate.</p></div><div class="card"><h3>Privacy</h3><p>The order form asks for a table number, or a name and mobile number for takeaway, only to handle the order. They are included in the WhatsApp message you send us. Phone calls and external services such as Google Maps follow their own practices.</p></div><div class="card"><h3>Accuracy</h3><p>Menu items, prices, hours and availability may change. Please call to confirm.</p></div></div></section><section id="manager" class="page"><h2>Management</h2><div class="sub"><a href="#manager">Orders</a><a href="#admin">Admin panel</a><a href="#report">Day report</a></div><p class="tag">No password is set. Orders and edits here are saved only in this browser.</p><p class="tag warn" hidden>This preview cannot save data. Open the file in a browser.</p><form id="orderForm" class="card"><label>Table number<input id="table" required></label><div id="pick"></div><label>Note for kitchen<input id="note"></label><button>Send to kitchen</button> <span id="msg" role="status"></span></form><h3 class="cat">Open orders</h3><div class="grid" id="running"></div></section><section id="kitchen" class="page"><h2>Kitchen</h2><p class="tag">No password is set. Orders and edits here are saved only in this browser.</p><p class="tag warn" hidden>This preview cannot save data. Open the file in a browser.</p><div class="grid" id="tickets"></div></section><section id="admin" class="page"><h2>Management</h2><div class="sub"><a href="#manager">Orders</a><a href="#admin">Admin panel</a><a href="#report">Day report</a></div><p class="tag">No password is set. Orders and edits here are saved only in this browser.</p><p class="tag warn" hidden>This preview cannot save data. Open the file in a browser.</p><form id="siteForm" class="card"><label>Home headline<textarea name="title" rows="2"></textarea></label><label>Home intro<textarea name="intro" rows="3"></textarea></label><label>Phone<input name="phone" required></label><label>Opening hours<input name="hours" required></label><label>Address<input name="address" required></label><button>Save details</button> <span id="saved" role="status"></span></form><h3 class="cat">Dishes and prices</h3><div class="grid" id="dishes"></div><p style="margin-top:20px"><button id="add">Add dish</button> <button id="reset">Reset data</button></p></section><section id="report" class="page"><h2>Management</h2><div class="sub"><a href="#manager">Orders</a><a href="#admin">Admin panel</a><a href="#report">Day report</a></div><p class="tag">No password is set. Orders and edits here are saved only in this browser.</p><p class="tag warn" hidden>This preview cannot save data. Open the file in a browser.</p><div class="grid" id="stats"></div><h3 class="cat">Dishes sold today</h3><div id="top"></div></section><section id="cart" class="page"><h2>Your cart</h2><div id="cartList"></div>
+<form id="checkout" class="card"><label>Order type<select id="type"><option>Dine-in</option><option>Takeaway</option></select></label>
+<label id="tableBox">Table number<input id="ctable"></label><div id="awayBox" hidden><label>Your name<input id="cname"></label><label>Mobile number<input id="cphone" type="tel" inputmode="numeric" pattern="[0-9]{10}" title="10 digit mobile number"></label></div>
+<label>Cooking note<input id="cnote"></label><fieldset class="pay"><legend>Payment</legend><label><input type="radio" name="pay" value="Pay at counter" checked><span>Pay at counter</span></label><label><input type="radio" name="pay" value="Pay online"><span>Pay online</span></label></fieldset><p id="payNote" class="tag" hidden>We will share payment details with you on WhatsApp.</p><button>Place order on WhatsApp</button></form><p id="done" role="status"></p></section><footer>© 2026 Your Restaurant. <a href="#legal">Legal and copyright</a></footer><a id="cartBtn" href="#cart" hidden></a><script>
+function go(){let id=location.hash.slice(1);if(!document.querySelector('.page#'+(id||'home')))id='home';id=id||'home';
+document.querySelectorAll('.page').forEach(e=>e.classList.toggle('on',e.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id||(a.closest('nav')&&a.hash==='#manager'&&(id==='admin'||id==='report'))));scrollTo(0,0)}
+addEventListener('hashchange',go);go()
+</script><script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const KEY='restaurantSite';
+const popular=['Paneer Butter Masala','Hakka Noodles','Paneer Tikka','Cold Coffee'];
+// defaults are read from the page itself
+const items=[];
+$$('#menu h3.cat').forEach(h=>$$('.card',h.nextElementSibling).forEach(c=>{
+ const name=$('h3',c).textContent;
+ items.push({id:items.length+1,cat:h.textContent,name,desc:$('p',c).firstChild.textContent,price:+$('p strong',c).textContent.replace(/\D/g,''),on:true,pop:popular.includes(name)})}));
+const D={title:'Good food,\nbig celebrations.',intro:$('header p').textContent,phone:'+91 93362 56603',hours:'10:00 AM to 12:00 AM',address:'Your address, Varanasi'};
+let S={items,site:{...D},orders:[]},saved=true;
+function load(){try{const v=JSON.parse(localStorage.getItem(KEY));if(v)S=v}catch(e){saved=false}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saved=false}render()}
+// remember original text so edits can be applied again and again
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,t=n.textContent;if(!n.parentElement.closest('script,#menu')&&[D.phone,D.hours,D.address].some(x=>t.includes(x)))nodes.push([n,t])}
+const tels=$$('a[href^="tel:"]');
+const today=()=>new Date().toLocaleDateString('en-CA');
+const total=o=>o.lines.reduce((a,l)=>a+l.qty*l.price,0);
+const lines=o=>o.lines.map(l=>`${l.qty} × ${esc(l.name)}`).join('<br>');
+const card=(t,b)=>`<div class="card"><h3>${t}</h3>${b}</div>`;
+function renderSite(){
+ const s=S.site;
+ $('header h1').innerHTML=esc(s.title).replace(/\n/g,'<br>');$('header p').textContent=s.intro;
+ nodes.forEach(([n,t])=>n.textContent=t.split(D.phone).join(s.phone).split(D.hours).join(s.hours).split(D.address).join(s.address));
+ tels.forEach(a=>a.href='tel:'+s.phone.replace(/[^\d+]/g,''));
+ const dish=i=>card(esc(i.name),`<p>${esc(i.desc)}<br><strong>₹${i.price}</strong></p><button data-add="${i.id}">Add to cart</button>`);
+ const on=S.items.filter(i=>i.on);
+ $('#menuList').innerHTML=[...new Set(on.map(i=>i.cat))].map(c=>`<h3 class="cat">${esc(c)}</h3><div class="grid">${on.filter(i=>i.cat===c).map(dish).join('')}</div>`).join('');
+ $('#popList').innerHTML=on.filter(i=>i.pop).map(dish).join('');
+}
+function renderOrder(){
+ const q={};$$('#pick input').forEach(i=>q[i.dataset.id]=i.value);
+ $('#pick').innerHTML=S.items.filter(i=>i.on).map(i=>`<label class="row"><span>${esc(i.name)} · ₹${i.price}</span><input type="number" min="0" max="99" data-id="${i.id}" value="${esc(q[i.id]||'')}" placeholder="0"></label>`).join('');
+ const open=S.orders.filter(o=>o.status!=='Served'&&o.status!=='Cancelled');
+ $('#running').innerHTML=open.map(o=>card(`${esc(o.label||'Table '+o.table)} · ${o.status}`,`<p>${lines(o)}<br><strong>₹${total(o)}</strong><br>${o.pay==='Pay online'?'Online payment · check received':'Pay at counter'}</p>`+(o.status==='Ready'?`<button data-set="Served" data-o="${o.id}">Mark served and paid</button>`:'')+`<button data-set="Cancelled" data-o="${o.id}">Cancel</button>`)).join('')||'<p>No open orders.</p>';
+ $('#tickets').innerHTML=open.filter(o=>o.status!=='Ready').map(o=>card(`${esc(o.label||'Table '+o.table)} · ${o.time}`,`<p>${lines(o)}</p>`+(o.note?`<p><em>${esc(o.note)}</em></p>`:'')+`<p>${o.status}</p><button data-o="${o.id}" data-set="${o.status==='New'?'Preparing':'Ready'}">${o.status==='New'?'Start preparing':'Order ready'}</button>`)).join('')||'<p>No orders waiting.</p>';
+}
+function renderReport(){
+ const day=S.orders.filter(o=>o.day===today()),paid=day.filter(o=>o.status==='Served'),sales=paid.reduce((a,o)=>a+total(o),0),n={};
+ paid.forEach(o=>o.lines.forEach(l=>n[l.name]=(n[l.name]||0)+l.qty));
+ const top=Object.entries(n).sort((a,b)=>b[1]-a[1]),max=top[0]?.[1]||1;
+ $('#stats').innerHTML=[['Sales','₹'+sales],['Paid orders',paid.length],['Average bill','₹'+(paid.length?Math.round(sales/paid.length):0)],['Still open',day.filter(o=>!['Served','Cancelled'].includes(o.status)).length],['Cancelled',day.filter(o=>o.status==='Cancelled').length]].map(([a,b])=>card(a,`<p class="big">${b}</p>`)).join('');
+ $('#top').innerHTML=top.map(([k,v])=>`<div class="bar"><span>${esc(k)} (${v})</span><i style="width:${v/max*100}%"></i></div>`).join('')||'<p>No paid orders today.</p>';
+}
+function renderAdmin(){
+ $$('#siteForm [name]').forEach(f=>f.value=S.site[f.name]);
+ $('#dishes').innerHTML=S.items.map(i=>`<div class="card" data-id="${i.id}"><label>Dish<input data-k="name" value="${esc(i.name)}"></label><label>Category<input data-k="cat" value="${esc(i.cat)}"></label><label>Description<input data-k="desc" value="${esc(i.desc)}"></label><label>Price ₹<input data-k="price" type="number" min="0" value="${i.price}"></label><label class="chk"><input type="checkbox" data-k="on" ${i.on?'checked':''}> Available</label><label class="chk"><input type="checkbox" data-k="pop" ${i.pop?'checked':''}> Show on home</label><button data-del="${i.id}">Delete dish</button></div>`).join('');
+}
+function cartLines(){S.cart=S.cart||{};return Object.entries(S.cart).map(([id,qty])=>{const d=S.items.find(i=>i.id==id&&i.on);return d&&{id,name:d.name,price:d.price,qty}}).filter(Boolean)}
+function renderCart(){const l=cartLines(),n=l.reduce((a,x)=>a+x.qty,0),t=total({lines:l});
+ $('#cartList').innerHTML=l.map(x=>`<div class="card row"><span>${esc(x.name)}<br><strong>₹${x.price*x.qty}</strong></span><span><button data-dec="${x.id}" aria-label="Remove one">−</button> ${x.qty} <button data-add="${x.id}" aria-label="Add one">+</button></span></div>`).join('')+(n?`<h3 class="cat">Total ₹${t}</h3>`:'<p>Your cart is empty. <a href="#menu">See the menu</a></p>');
+ $('#checkout').hidden=!n;const b=$('#cartBtn');b.hidden=!n||location.hash==='#cart';b.textContent=`View cart (${n}) · ₹${t}`}
+function render(){renderCart();renderSite();renderOrder();renderReport();renderAdmin();$$('.warn').forEach(e=>e.hidden=saved)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.add){S.cart=S.cart||{};S.cart[b.dataset.add]=Math.min(99,(S.cart[b.dataset.add]||0)+1);$('#done').textContent='';save()}
+ if(b.dataset.dec){if(--S.cart[b.dataset.dec]<1)delete S.cart[b.dataset.dec];save()}
+ if(b.dataset.set){if(b.dataset.set==='Cancelled'&&!confirm('Cancel this order?'))return;S.orders.find(o=>o.id==b.dataset.o).status=b.dataset.set;save()}
+ if(b.dataset.del&&confirm('Delete this dish?')){S.items=S.items.filter(i=>i.id!=b.dataset.del);save()}
+ if(b.id==='add'){S.items.push({id:Date.now(),cat:'New',name:'New dish',desc:'',price:0,on:false,pop:false});save()}
+ if(b.id==='reset'&&confirm('Erase all orders and edits on this device?')){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}
+});
+$('#orderForm').addEventListener('submit',e=>{e.preventDefault();
+ const l=$$('#pick input').filter(i=>+i.value>0).map(i=>{const d=S.items.find(x=>x.id==i.dataset.id);return{name:d.name,price:d.price,qty:Math.floor(+i.value)}});
+ if(!l.length){$('#msg').textContent='Add a quantity for at least one dish.';return}
+ S.orders.push({id:Date.now(),day:today(),time:new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}),table:$('#table').value,note:$('#note').value,lines:l,status:'New'});
+ e.target.reset();$$('#pick input').forEach(i=>i.value='');$('#msg').textContent='Order sent to kitchen.';save()});
+$('#siteForm').addEventListener('submit',e=>{e.preventDefault();$$('#siteForm [name]').forEach(f=>S.site[f.name]=f.value);save();$('#saved').textContent='Saved.'});
+$('#dishes').addEventListener('change',e=>{const i=S.items.find(x=>x.id==e.target.closest('[data-id]').dataset.id),k=e.target.dataset.k;i[k]=e.target.type==='checkbox'?e.target.checked:k==='price'?Math.max(0,+e.target.value):e.target.value;save()});
+addEventListener('storage',()=>{load();render()});
+const kind=()=>{const away=$('#type').value==='Takeaway';$('#tableBox').hidden=away;$('#awayBox').hidden=!away;$('#ctable').required=!away;$('#cname').required=$('#cphone').required=away};
+$('#type').addEventListener('change',kind);
+$$('[name=pay]').forEach(r=>r.addEventListener('change',()=>$('#payNote').hidden=r.value!=='Pay online'));
+$('#checkout').addEventListener('submit',e=>{e.preventDefault();const away=$('#type').value==='Takeaway',l=cartLines();if(!l.length)return;
+ S.orders.push({id:Date.now(),day:today(),time:new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}),table:$('#ctable').value,label:away?`Takeaway: ${$('#cname').value} (${$('#cphone').value})`:'',note:$('#cnote').value,lines:l.map(({name,price,qty})=>({name,price,qty})),status:'New',pay:$('[name=pay]:checked').value});
+ const o=S.orders[S.orders.length-1];
+ const text=['New order',away?`Takeaway: ${$('#cname').value}, ${$('#cphone').value}`:`Dine-in, table ${o.table}`,'',...o.lines.map(x=>`${x.qty} x ${x.name} = ₹${x.qty*x.price}`),'',`Total: ₹${total(o)}`,`Payment: ${o.pay}`,o.note?`Note: ${o.note}`:''].join('\n').trim();
+ const url='https://wa.me/919336256603?text='+encodeURIComponent(text);window.open(url,'_blank');
+ S.cart={};e.target.reset();kind();$('#payNote').hidden=true;$('#done').innerHTML=`Press Send in WhatsApp to complete your order. <a href="${url}" target="_blank" rel="noopener">Open WhatsApp again</a>`;save()});
+addEventListener('hashchange',renderCart);kind();
+load();render();
+})();
+</script></body></html>
